@@ -1,4 +1,4 @@
-# Welcome to the fp-budgeting wiki!
+# Meeting #1
 
     「Expensive tracker, road to saving for a lambo」
 
