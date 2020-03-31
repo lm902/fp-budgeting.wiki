@@ -20,7 +20,13 @@ Build a web application for budgeting
 
 ## Tech stack
 
+### Application
+
 The application will be developed using [React](https://reactjs.org/).
+
+### Back-end
+
+The application will connect to [LeanCloud](https://leancloud.app/) for data storage and user authentication.
 
 ## Contribution
 
