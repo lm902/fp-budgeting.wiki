@@ -31,3 +31,9 @@ The application will connect to [LeanCloud](https://leancloud.app/) for data sto
 - Each member will create a working branch. Create pull request to master once completed and tested a modification.
 
 - Contribution to JavaScript code follows [JavaScript Standard Style](https://standardjs.com/), run "npx standard --fix" to test against the rules.
+
+## Proposed Features
+- Record & Categorize Income
+- Record & Categorize Budgeted Expense
+- Record & Categorize Actual Expenses
+- Graph Budget Performance (Budgeted vs. Actual)
