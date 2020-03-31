@@ -21,3 +21,9 @@ Build a web application for budgeting
 ## Tech stack
 
 The application will be developed using [React](https://reactjs.org/).
+
+## Contribution
+
+- Each member will create a working branch. Create pull request to master once completed and tested a modification.
+
+- Contribution to JavaScript code follows [JavaScript Standard Style](https://standardjs.com/), run "npm test" to test against the rules.
