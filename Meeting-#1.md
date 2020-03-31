@@ -32,4 +32,4 @@ The application will connect to [LeanCloud](https://leancloud.app/) for data sto
 
 - Each member will create a working branch. Create pull request to master once completed and tested a modification.
 
-- Contribution to JavaScript code follows [JavaScript Standard Style](https://standardjs.com/), run "npm test" to test against the rules.
+- Contribution to JavaScript code follows [JavaScript Standard Style](https://standardjs.com/), run "npx standard --fix" to test against the rules.
