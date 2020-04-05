@@ -5,7 +5,7 @@
   * Date
   * Name
   * Type (Expense or Income)
-  * Category (Linked to UserCategories)
+  * Category (Linked to UserCategories 'Category Array')
 * User Categories
   * Username
   * Category Array [‘Mortgage’, ‘Grocery’, etc]
