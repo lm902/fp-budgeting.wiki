@@ -8,5 +8,5 @@
   * Category (Linked to UserCategories 'Category Array')
 * User Categories
   * Username
-  * Category Object Array
-    * {Category, Budget}
+  * Category/Budget Array
+    * [{Category, Budget}]
